@@ -2,13 +2,17 @@
 
 package atlantafx.sampler.layout;
 
+import java.util.Collections;
+import java.util.List;
+import java.util.Objects;
+
+import org.jetbrains.annotations.Nullable;
+import org.kordamp.ikonli.javafx.FontIcon;
+
 import atlantafx.base.controls.Spacer;
 import atlantafx.base.theme.Tweaks;
 import atlantafx.sampler.page.Page;
 import atlantafx.sampler.util.NodeUtils;
-import java.util.Collections;
-import java.util.List;
-import java.util.Objects;
 import javafx.css.PseudoClass;
 import javafx.geometry.Pos;
 import javafx.scene.Cursor;
@@ -19,8 +23,6 @@ import javafx.scene.control.TreeItem;
 import javafx.scene.control.TreeView;
 import javafx.scene.input.MouseButton;
 import javafx.scene.layout.HBox;
-import org.jetbrains.annotations.Nullable;
-import org.kordamp.ikonli.javafx.FontIcon;
 
 public final class NavTree extends TreeView<Nav> {
 
